@@ -1,0 +1,11 @@
+.button-ayuda{
+  background-color: black;
+  bottom: 20px;
+  right: 20px;
+  color: #ffffff;
+  padding: 8px 16px;
+  border: red;
+  border-radius: 50%;
+  cursor: pointer;
+  position: fixed
+}

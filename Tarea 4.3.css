@@ -1,0 +1,23 @@
+
+:root {
+    --color-primario: red;       
+    --color-texto-claro: white;    
+    --fuente-titulos: 'Georgia', serif;
+}
+
+.boton-cancelar {
+    background-color: var(--color-primario);
+    color: var(--color-texto-claro);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.titulo-seccion {
+    font-family: var(--fuente-titulos);
+    color: var(--color-primario);
+    background: none;
+    border: 2px solid var(--color-primario);
+    padding: 10px 20px;
+    cursor: pointer;
+}
